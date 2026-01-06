@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    ;
+}
+
+body {
+    background-image: linear-gradient(to right, #7d57b6, #b64bca);
+
+    & section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 20rem;
+
+        & .container {
+
+            & .btn {
+                & #myButton {
+                    background-color: #051937;
+                    color: white;
+                    font-size: 1rem;
+                    border-radius: 30px;
+                    -webkit-border-radius: 30px;
+                    -moz-border-radius: 30px;
+                    -ms-border-radius: 30px;
+                    -o-border-radius: 30px;
+                    width: 13rem;
+                    height: auto;
+                    padding: 0.9rem;
+                    margin: 1rem;
+                    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+
+                }
+
+                & #myButton2 {
+                    background-color: #a7eb10;
+                    color: white;
+                    font-size: 1rem;
+                    border-radius: 30px;
+                    -webkit-border-radius: 30px;
+                    -moz-border-radius: 30px;
+                    -ms-border-radius: 30px;
+                    -o-border-radius: 30px;
+                    width: 13rem;
+                    height: auto;
+                    padding: 0.9rem;
+                    margin: 1rem;
+                    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+                }
+
+            }
+
+            h2 {
+                font-size: 1rem;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-bottom: 1rem;
+                color: white;
+            }
+
+            & .copycode {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                color: white;
+
+
+                background: rgba(255, 255, 255, 0.15);
+                border-left: 6px solid white;
+                border-radius: 10px;
+
+                margin-bottom: 1.2rem;
+                width: 90%;
+                padding: 1rem;
+            }
+        }
+    }
+}
